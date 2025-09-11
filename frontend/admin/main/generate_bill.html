@@ -150,7 +150,7 @@
       const totalAmount = parseFloat(document.getElementById('totalAmount').textContent);
 
       try {
-        const res = await fetch("http://localhost:5000/api/admin/bill", {
+        const res = await fetch("https://sridurgadeviborewells.onrender.com/api/admin/bill", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ bookingId, items, totalAmount })

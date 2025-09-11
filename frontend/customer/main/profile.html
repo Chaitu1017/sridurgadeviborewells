@@ -142,7 +142,7 @@
       }
 
       try {
-        const res = await fetch(`http://localhost:5000/api/customer/profile/${customerId}`);
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/profile/${customerId}`);
         if (!res.ok) throw new Error("Failed to fetch profile");
         const customer = await res.json();
 
@@ -178,7 +178,7 @@
             const customerId = localStorage.getItem("customerId");
 
             try {
-              const res = await fetch(`http://localhost:5000/api/customer/profile/image/${customerId}`, {
+              const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/profile/image/${customerId}`, {
                 method: "PUT",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ profileImage: base64Image })

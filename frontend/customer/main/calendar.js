@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
   async function fetchAvailability(year, month) {
     const firstDay = new Date(year, month, 1).toISOString().split('T')[0];
     const lastDay = new Date(year, month + 1, 0).toISOString().split('T')[0];
-    const response = await fetch(`http://localhost:5000/api/customer/availability?startDate=${firstDay}&endDate=${lastDay}&type=${bookingType}`);
+    const response = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/availability?startDate=${firstDay}&endDate=${lastDay}&type=${bookingType}`);
     return response.json();
   }
 

@@ -183,7 +183,7 @@
 
       try {
         // Try Admin Login
-        let res = await fetch("http://localhost:5000/api/admin/login", {
+        let res = await fetch("https://sridurgadeviborewells.onrender.com/api/admin/login", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ phone, password })
@@ -199,7 +199,7 @@
         }
 
         // Try Customer Login
-        res = await fetch("http://localhost:5000/api/customer/login", {
+        res = await fetch("https://sridurgadeviborewells.onrender.com/api/customer/login", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ phone, password })
@@ -233,7 +233,7 @@
 
       try {
         // Try Customer Reset
-        let res = await fetch("http://localhost:5000/api/customer/forgot-password", {
+        let res = await fetch("https://sridurgadeviborewells.onrender.com/api/customer/forgot-password", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ phone: phone.trim(), newPassword })
@@ -241,7 +241,7 @@
 
         if (!res.ok) {
           // Try Admin Reset
-          res = await fetch("http://localhost:5000/api/admin/forgot-password", {
+          res = await fetch("https://sridurgadeviborewells.onrender.com/api/admin/forgot-password", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ phone: phone.trim(), newPassword })

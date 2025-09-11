@@ -1,6 +1,6 @@
 async function callAPI() {
   try {
-    let res = await fetch("http://localhost:5000/api/hello");
+    let res = await fetch("https://sridurgadeviborewells.onrender.com/api/hello");
     let data = await res.json();
     document.getElementById("response").innerText = data.message;
   } catch (err) {

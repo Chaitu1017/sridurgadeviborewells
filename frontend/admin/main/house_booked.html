@@ -60,7 +60,7 @@
     // Fetch House bookings
     async function fetchBookings() {
       try {
-        const res = await fetch("http://localhost:5000/api/admin/bookings/type/House");
+        const res = await fetch("https://sridurgadeviborewells.onrender.com/api/admin/bookings/type/House");
         if (!res.ok) throw new Error("Failed to fetch bookings");
         const bookings = await res.json();
 
@@ -117,7 +117,7 @@
     // Update booking status
     async function updateStatus(bookingId, newStatus) {
       try {
-        const res = await fetch(`http://localhost:5000/api/admin/bookings/${bookingId}/status`, {
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/admin/bookings/${bookingId}/status`, {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ status: newStatus })

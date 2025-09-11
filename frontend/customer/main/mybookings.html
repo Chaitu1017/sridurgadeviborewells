@@ -157,11 +157,11 @@
             }
 
             try {
-                const bookingsRes = await fetch(`http://localhost:5000/api/customer/${customerId}/bookings`);
+                const bookingsRes = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/${customerId}/bookings`);
                 if (!bookingsRes.ok) throw new Error("Failed to fetch bookings");
                 const bookings = await bookingsRes.json();
 
-                const reviewsRes = await fetch(`http://localhost:5000/api/customer/${customerId}/reviews`);
+                const reviewsRes = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/${customerId}/reviews`);
                 if (!reviewsRes.ok) throw new Error("Failed to fetch reviews");
                 let reviews = await reviewsRes.json();
                 if (!Array.isArray(reviews)) reviews = [];
@@ -204,7 +204,7 @@
         async function cancelBooking(id) {
             if (confirm("Are you sure you want to cancel this booking?")) {
                 try {
-                    const res = await fetch(`http://localhost:5000/api/customer/booking/${id}/cancel`, { method: "PUT" });
+                    const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/booking/${id}/cancel`, { method: "PUT" });
                     if (!res.ok) throw new Error("Failed to cancel booking");
                     alert("Booking cancelled!");
                     loadBookings();

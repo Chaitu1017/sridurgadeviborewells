@@ -72,7 +72,7 @@
       }
 
       try {
-        const res = await fetch(`http://localhost:5000/api/customer/profile/${customerId}`);
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/profile/${customerId}`);
         const customer = await res.json();
         if (res.ok && customer) {
           document.getElementById("name").value = customer.name;
@@ -113,7 +113,7 @@
       }
 
       try {
-        const res = await fetch(`http://localhost:5000/api/customer/profile/${customerId}`, {
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/profile/${customerId}`, {
           method: "PUT",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(body)

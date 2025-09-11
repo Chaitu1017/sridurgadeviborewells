@@ -122,7 +122,7 @@
     // Fetch warehouse summary
     const fetchWarehouseData = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/admin/warehouse-summary");
+        const res = await fetch("https://sridurgadeviborewells.onrender.com/api/admin/warehouse-summary");
         if (!res.ok) throw new Error("Failed to fetch warehouse summary");
         const data = await res.json();
 
@@ -154,7 +154,7 @@
       }
 
       try {
-        const res = await fetch("http://localhost:5000/api/admin/warehouse/add-stock", {
+        const res = await fetch("https://sridurgadeviborewells.onrender.com/api/admin/warehouse/add-stock", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ item, quantity })

@@ -60,7 +60,7 @@
       }
 
       try {
-        const res = await fetch(`http://localhost:5000/api/customer/${customerId}/bills`);
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/${customerId}/bills`);
         if (!res.ok) throw new Error("Failed to fetch bills");
         const bills = await res.json();
 

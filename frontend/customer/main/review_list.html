@@ -110,7 +110,7 @@
       }
 
       try {
-        const res = await fetch(`http://localhost:5000/api/customer/${customerId}/reviews`);
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/customer/${customerId}/reviews`);
         if (!res.ok) throw new Error("Failed to fetch reviews");
 
         const reviews = await res.json();

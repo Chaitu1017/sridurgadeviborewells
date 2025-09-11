@@ -109,7 +109,7 @@
       }
 
       try {
-        const res = await fetch(`http://localhost:5000/api/admin/profile/${adminId}`);
+        const res = await fetch(`https://sridurgadeviborewells.onrender.com/api/admin/profile/${adminId}`);
         if (!res.ok) throw new Error("Failed to fetch profile");
 
         const admin = await res.json();
